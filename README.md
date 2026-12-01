@@ -1,4 +1,4 @@
-## Hi, I'm blkdynamite 👋
+## Hi, I'm George 👋
 
 I build applied AI and data systems: retrieval pipelines, multi-agent workflows, autonomous agents, LLM developer tooling, and causal/ML analytics. I treat evaluation, failure handling and guardrails as part of the design from the start.
 
